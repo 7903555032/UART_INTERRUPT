@@ -1,0 +1,4 @@
+../Src/uart_polling_tx.c:18:6:uart_polling_tx	8	static
+../Src/uart_polling_tx.c:47:17:uart_compute_brr	32	static
+../Src/uart_polling_tx.c:70:7:uart_send_char	16	static
+../Src/uart_polling_tx.c:80:7:uart_send_string	16	static
